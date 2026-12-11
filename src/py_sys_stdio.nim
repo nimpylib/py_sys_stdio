@@ -2,7 +2,7 @@
 const weirdTarget = defined(nimscript)  # js is supported
 when not weirdTarget:
   # CPython's stdio is init-ed by create_stdio in Python/pylifecycle.c
-  import pkg/pyio_open as io
+  import pkg/pyio as io
   export io.read, io.readline, io.write, io.fileno, io.isatty, io.flush
   export io.stdin, io.stdout, io.stderr
 

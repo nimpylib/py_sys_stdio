@@ -22,6 +22,6 @@ template pylib(x, ver) =
   requires if pylibPre == "": x & ver
            else: pylibPre & x
 
-pylib "pyio_open", " ^= 0.1.0"
+pylib "pyio", " ^= 0.1.0"
 
 
